@@ -3,7 +3,7 @@ package product;
 import java.util.ArrayList;
 
 /**
- * Represents a shopping cart for the store.
+ * Represents a shopping cart for the store items.
  *
  * Holds products selected by the user for purchase.
  *
